@@ -1,0 +1,1 @@
+Pydantic is Python's most popular data validation and parsing library. It forces untrusted or messy input data to conform to strict schema definitions using Python type hints. Developers rely on it for clean API request/response handling (like in FastAPI) and for guaranteeing structured outputs in modern AI engineering.
